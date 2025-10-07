@@ -1,0 +1,16 @@
+﻿@model bool
+<form asp-action="DeleteProduct" asp-controller="Product" method="post">
+    <table>
+       Enter Product Id:<input type="number" name="id" />
+       <br />
+       <input type="submit" value="Delete Product"/>
+       <br/>
+    </table>
+</form>
+
+@if(@Model)
+{
+    <p>Product Deleted Succesfully</p>
+    <br />
+    <hr />
+}

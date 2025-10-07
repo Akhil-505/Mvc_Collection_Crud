@@ -1,0 +1,18 @@
+﻿@model Product
+<form asp-action="DisplayById" asp-controller="Product" method="post">
+    <table>
+       Enter Product Id:<input type="number" name="id" />
+       <br />
+       <input type="submit" value="Display Product"/>
+       <br/>
+    </table>
+</form>
+
+@if(Model!=null)
+{
+    <p>Product Id   :@Model.Id</p>
+    <p>Product Name :@Model.Name</p>
+    <p>Product Price:@Model.Price</p>
+    <br />
+    <hr />
+}

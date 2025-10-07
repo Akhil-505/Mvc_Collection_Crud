@@ -1,0 +1,23 @@
+﻿@model Product
+<form asp-action="AddProduct" asp-controller="Product" method="post">
+    <table>
+         Enter Product Name:
+        <input type="text" asp-for=Name/>
+        <br />
+        Enter Product Price:
+        <input type="text" asp-for=Price />
+        <br />
+
+        <input type="submit" value="Add Product" />
+        <br />
+    </table>
+</form>
+
+@if (Model != null)
+{<p>Product Added Succesfully</p>
+    <p>Product Id   :@Model.Id</p>
+    <p>Product Name :@Model.Name</p>
+    <p>Product Price:@Model.Price</p>
+    <br />
+    <hr />
+}
